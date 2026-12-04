@@ -3,16 +3,16 @@
   "source": "NSHE_ORACLE_EXTERNAL_INTEGRATION",
   "rootkey": "Adiguna.Sopyan.RootKey",
   "prime_id": "1801d0eebe91c6ad",
-  "timestamp": "2026-12-04T02:21:46.594925+00:00",
+  "timestamp": "2026-12-04T02:26:48.040699+00:00",
   "data_streams": {
     "crypto": {
       "BTC_USD": {
-        "price": 52206,
+        "price": 52140,
         "change_24h": "-12.1%"
       },
       "SOL_USD": {
-        "price": 68.51,
-        "change_24h": "-3.7%"
+        "price": 68.53,
+        "change_24h": "-3.5%"
       }
     },
     "osint": {
@@ -22,7 +22,7 @@
         "APT-ShadowStrike",
         "RansomHive-v3"
       ],
-      "last_updated": "2026-12-04T02:21:46.594745+00:00"
+      "last_updated": "2026-12-04T02:26:48.040439+00:00"
     },
     "swarm_metrics": {
       "total_clones": 24596,
